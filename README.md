@@ -1,6 +1,8 @@
 # fit_mixtur
 Fit the mixture model Use fit_mixtur (mixtur) With (In) R Software
 
+https://www.youtube.com/watch?v=WSY3X2Q_zd4
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
